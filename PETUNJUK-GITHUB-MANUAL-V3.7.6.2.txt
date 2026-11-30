@@ -1,0 +1,22 @@
+YMOR V3.7.6.2 — PAKET GITHUB MANUAL
+
+ISI PAKET:
+- .github/workflows/build-apk.yml  <- workflow pada ROOT repository (wajib)
+- Ymor-Android-Project.zip         <- seluruh source Android terbaru
+- build-apk.yml                    <- salinan workflow untuk memudahkan salin-tempel
+- CATATAN-PERBAIKAN-V3.7.6.2.md    <- ringkasan patch
+
+CARA MEMASANG DI GITHUB VIA WEB:
+1. Ekstrak ZIP manual ini di komputer.
+2. Di repository GitHub, pilih Add file -> Create new file.
+3. Pada nama file, ketik persis: .github/workflows/build-apk.yml
+4. Buka build-apk.yml dari hasil ekstrak, salin seluruh isinya, tempel ke GitHub, lalu Commit changes.
+5. Kembali ke root repository. Pilih Add file -> Upload files.
+6. Upload Ymor-Android-Project.zip dari hasil ekstrak, lalu Commit changes.
+7. Buka Actions -> Build Ymor APK -> Run workflow.
+
+PENTING:
+- Jangan mengunggah ZIP manual ini sebagai satu file ke repository.
+- Jangan menaruh workflow hanya di dalam Ymor-Android-Project.zip. GitHub perlu workflow pada .github/workflows di ROOT repository.
+- Ganti ZIP source lama dengan ZIP source V3.7.6.2; jangan biarkan dua ZIP source berbeda di root.
+- Workflow tetap sama; tidak perlu mengganti workflow jika sudah terpasang dengan benar.
